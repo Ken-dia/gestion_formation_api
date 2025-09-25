@@ -14,8 +14,8 @@ Cette API REST permet de gérer un système de formation avec des utilisateurs (
 ### Installation
 ```bash
 # Cloner le projet
-git clone <repository-url>
-cd gestion_formation
+git clone https://github.com/Ken-dia/gestion_formation_api.git
+cd gestion_formation_api
 
 # Installer les dépendances
 composer install
